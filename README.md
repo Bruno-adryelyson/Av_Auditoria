@@ -103,27 +103,3 @@ Na pasta raiz do projeto, execute:
 python -m unittest discover -s tests -v
 ```
 
-## Regras de auditoria e interpretação
-
-As regras estão documentadas em [`docs/metodologia.md`](docs/metodologia.md). As classificações de SQL Injection e Path Traversal são heurísticas textuais aplicadas às rotas. Elas identificam padrões que merecem análise, mas não provam que uma exploração foi bem-sucedida. Da mesma forma, uma resposta HTTP 403 é um registro de bloqueio, não evidência de comprometimento.
-
-## Observações sobre o conjunto fornecido
-
-O arquivo incluído contém registros de laboratório de um e-commerce. A aplicação não acessa diretamente um banco de dados SQL: ela audita os logs fornecidos. Para uma auditoria de banco de dados propriamente dita, seriam necessários o banco ou seus metadados e, conforme o escopo, logs nativos do SGBD.
-
-As faixas de IP presentes no conjunto incluem blocos reservados para documentação/testes. Portanto, não devem ser usadas para atribuir atividade a pessoas ou organizações reais.
-
-## Publicar no GitHub
-
-Crie um repositório vazio no GitHub. Na pasta do projeto, execute:
-
-```powershell
-git init
-git add .
-git commit -m "Projeto inicial LogLab - auditoria de logs"
-git branch -M main
-git remote add origin https://github.com/SEU-USUARIO/loglab-auditoria.git
-git push -u origin main
-```
-
-Substitua a URL pelo endereço do seu repositório. O conjunto compactado está incluído na pasta `data` para que o projeto possa ser executado após o clone.
