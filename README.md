@@ -17,3 +17,6 @@ Projeto acadêmico em Python para analisar registros de um sistema de e-commerce
 - Opção para carregar outro arquivo JSONL pela barra lateral.
 
 
+chave:20231035000319
+
+
